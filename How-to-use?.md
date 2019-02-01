@@ -1,0 +1,1 @@
+It is simple as just write in number and press enter.
